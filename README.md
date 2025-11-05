@@ -95,13 +95,6 @@ jupyter notebook Project_2.ipynb
 - **Scikit-learn**: Machine learning models and preprocessing
 - **XGBoost**: Gradient boosting ensemble model
 
-## Author
-
-[Your Name]
-- Course: Practical Data Science
-- Institution: Pace University
-- Semester: Fall 2025
-
 ## License
 
 This project is for educational purposes only.
